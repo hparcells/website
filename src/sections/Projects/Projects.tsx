@@ -26,7 +26,7 @@ const projectShowcase: Project[] = [
   {
     name: 'Elemental Reborn',
     description:
-      'Yet another clone of carykh\'s "Elemental 3". Combine elements to discover new elements, each of which created and voted on by other players. Elemental Reborn was host to 1500+ users and currently contains more then 4.4k elements!\n\nBuilt using React w/ TypeScript and Socket.IO, utilizing a MongoDB Atlas database, all powered by a Node.js and Express backend.',
+      'Yet another clone of carykh\'s "Elemental 3". Combine elements to discover new elements, each of which created and voted on by other players. Elemental Reborn was host to 7000+ users and currently contains more then 12.8k elements!\n\nBuilt using React w/ TypeScript and Socket.IO, utilizing a MongoDB Atlas database, all powered by a Node.js and Express backend.',
     image: elementalRebornImage,
     github: 'https://github.com/hparcells/elemental-reborn',
     demo: 'https://elemental.hunterparcells.com/',
