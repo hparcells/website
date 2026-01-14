@@ -8,7 +8,7 @@ function AboutMe() {
       <div className={classes.wrapper}>
         <div className={classes.content}>
           <p>
-            Currently a fourth year Computer Science student out of southeast Michigan. I' a
+            Currently a fourth year Computer Science student out of southeast Michigan. I'm a
             self-taught programmer dating back to 2014-15 with a background in Java and C++,
             eventually finding my niche in the endless world of web development. After exploring
             various technologies, I've found myself enjoying working with the MERN stack and Next.js
