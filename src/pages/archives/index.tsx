@@ -28,15 +28,8 @@ function ArchivesIndex() {
             <InlineChip text='Under Construction' />
           </li>
           <li>
-            <Link href='/archives/writing'>Writing</Link>
-          </li>
-          <li>
             <Link href='/archives/spreadsheets'>Spreadsheets</Link>
           </li>
-          {/* <li>
-            Music
-            <InlineChip text='Under Construction' />
-          </li> */}
         </ul>
         <ul>
           <li>
