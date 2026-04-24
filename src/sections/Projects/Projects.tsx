@@ -7,6 +7,7 @@ import classes from './Projects.module.scss';
 import elementalRebornImage from '/public/img/elemental-reborn.png';
 import risingSwagImage from '/public/img/rising-swag.png';
 import smtBuildTrackingImage from '/public/img/smt-build-tracking.png';
+import tckImage from '/public/img/tck.png';
 
 const projectShowcase: Project[] = [
   {
@@ -14,6 +15,13 @@ const projectShowcase: Project[] = [
     description:
       "A scalable production tool to improve the visibility, accountability, and monitoring of steps within the build process.\n\nBuilt on Ignition's Perspective module and SQL Server during my second internship at Magna Electronics.",
     image: smtBuildTrackingImage
+  },
+  {
+    name: 'TCK.gg',
+    description:
+      'A full-stack community platform built for a content creator, featuring authentication, moderation tools, and interactive user-facing features.\n\nFocused on translating design into a responsive web application with integrated API-driven functionality.',
+    image: tckImage,
+    github: 'https://github.com/tck-gg/tck'
   },
   {
     name: 'Rising Swag',
