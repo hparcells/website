@@ -73,9 +73,6 @@ function ArchivesIndex() {
           <li>
             <Link href='/archives/cool'>Cool People</Link>
           </li>
-          <li>
-            <Link href='/archives/banners'>Banners</Link>
-          </li>
         </ul>
       </div>
     </Layout>
