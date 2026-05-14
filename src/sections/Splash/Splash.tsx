@@ -113,7 +113,7 @@ function Splash() {
         >
           <div className={classes.news}>
             <p>
-              Check out the <Link href='/archives'>Archives</Link>!
+              Check out the <a href='https://archives.hunterparcells.com/'>Archives</a>!
             </p>
           </div>
           <FontAwesomeIcon icon={faChevronDown} className={classes.scrollIcon} />

@@ -56,8 +56,8 @@ function Projects() {
         })}
         <div className={classes.footer}>
           <p>
-            For more projects and more content, check out <Link href='/archives'>The Archives</Link>
-            .
+            For more projects and more content, check out{' '}
+            <a href='https://archives.hunterparcells.com/'>The Archives</a>.
           </p>
         </div>
       </div>
